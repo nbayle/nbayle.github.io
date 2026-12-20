@@ -1,3 +1,0 @@
-[submodule "wx"]
-	path = wx
-	url = git@github.com:nbayle/wx.git
